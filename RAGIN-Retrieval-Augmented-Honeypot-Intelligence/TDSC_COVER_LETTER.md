@@ -67,7 +67,7 @@ than a rounded-up headline.
 
 The full artifact tree, including both independent 218-query campaigns, the
 audit records, and the figure-audit output, is public at
-https://github.com/0xLAB-art/The-Intelligence-Ladder. Appendix B lists the
+the anonymized artifact repository. Appendix B lists the
 exact command sequence that regenerates every table and figure; the
 deterministic parts run offline. The manuscript is [not under consideration
 elsewhere / state status]. I have no conflicts of interest.

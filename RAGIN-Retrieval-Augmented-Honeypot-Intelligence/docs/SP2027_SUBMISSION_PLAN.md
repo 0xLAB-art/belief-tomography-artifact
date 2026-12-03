@@ -78,7 +78,7 @@ The advisory assumes several P0 items are missing entirely. Several are **partia
 | 13 RQ4 | power-limited | Correct (6/400 informative sessions) | Decide strengthen-vs-demote **this week** (§2 Q1) |
 | 17 "human evaluators" wording bug | must fix | **Already fixed** — `evaluation.tex` explicitly says the heading is deliberately not "human evaluators" and defines 0.750 as within-model consistency; `main.tex:88` and `introduction.tex` say "no human raters participate" | None. Strike from the todo list |
 | 21 Format | 24 pp | 25 pp IEEEtran **journal** format | Full S&P restructure: 13 pp body + ≤5 pp refs/appendix, `conference,compsoc`, US Letter |
-| 22 Anonymization | missing | Correct — identifiable repo (`0xLAB-art/The-Intelligence-Ladder`), author identity in paper | Anonymous artifact mirror; strip git metadata; anonymous.4open.science or anonymized hosting |
+| 22 Anonymization | missing | Correct — the deposit is the anonymized mirror; the manuscript lives outside it | Anonymous artifact mirror; strip git metadata; anonymous.4open.science or anonymized hosting |
 | 25 Simultaneous submission | must resolve | TDSC cover letter exists with concurrent-submission placeholder; **ESWA major-revision is pending** (`ESWA-D-26-33173`, `RESPONSE_LETTER_ESWA-S-26-45224.md`) | Resolve venue state **before** Nov 10 — see §2 Q2 |
 
 Also verified: S&P 2027 second-round deadlines (abstract Nov 10 / paper Nov 17) and GenAI-disclosure + ethics-fields requirements per the CFP.

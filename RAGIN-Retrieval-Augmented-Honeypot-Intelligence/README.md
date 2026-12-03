@@ -88,7 +88,7 @@ The serving path runs top to bottom. Gates are amber; stores are grey; dashed pa
 ## Quick start
 
 ```bash
-git clone https://github.com/0xLAB-art/The-Intelligence-Ladder.git
+git clone <artifact-repository-url>
 cd The-Intelligence-Ladder
 
 python3 -m venv .venv && source .venv/bin/activate
