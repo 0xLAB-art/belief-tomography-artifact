@@ -1,7 +1,5 @@
 # Supervisor Review Brief — The Intelligence Ladder (v3, 2026-09-24)
 
-**Paper:** `paper/main.pdf` — 20 pages, IEEEtran journal format
-**Also at:** `https://github.com/0xLAB-art/The-Intelligence-Ladder` (paper + full artifact tree)
 **Requested by:** Anonymous — review before any submission decision.
 **Reviewed copy:** commit `60f1c9a`, PDF SHA-256 starts `c05cc089d6625093`.
 

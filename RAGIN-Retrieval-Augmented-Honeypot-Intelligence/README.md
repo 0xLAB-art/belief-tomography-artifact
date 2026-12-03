@@ -12,17 +12,7 @@
 [![Docker](https://img.shields.io/badge/Deploy-Docker%20Compose-2496ED?logo=docker&logoColor=white)](docker-compose.yml)
 [![Tests](https://img.shields.io/badge/Tests-1%2C715%20collected-brightgreen)](tests/)
 
-**Canonical next release/submission surface: [`paper/sp2027.pdf`](paper/sp2027.pdf)** (shorter rescue manuscript, source [`paper/sp2027.tex`](paper/sp2027.tex)) · Full audit/extended companion: [`paper/main.pdf`](paper/main.pdf) ([`paper/main.tex`](paper/main.tex))
-
-> Manuscript status (2026-10-08, Task 5 of the audit remediation plan):
-> `paper/sp2027.tex` is the canonical surface for any future release/submission
-> package; `paper/main.tex` is the full audit manuscript and is maintained as
-> its companion. Neither PDF is submission-ready: the `algorithm.sty` blocker
-> was resolved on 2026-10-08 by installing `texlive-science` (Task 7 of the
-> audit remediation plan), and both PDFs were rebuilt from the current sources
-> on 2026-10-08 (main.pdf 27 pp, sp2027.pdf 12 pp after hard-review integration). They become submission
-> candidates only after the evidence gates in
-> `docs/RAGIN_RESULTS_LEDGER_2026-10-08.md` pass.
+**Manuscript:** not included in this artifact deposit. The deposit carries the platform, the frozen experiment records, and the evidence files; manuscript sources and PDFs live outside it.
 
 </div>
 
@@ -120,7 +110,7 @@ Every number in the paper resolves to a persisted artifact in [`results/`](resul
 `data/` and `data/training/`; every command writes the listed artifact path. The
 **provider-free** steps run offline (deterministic, 0 LLM tokens); only the **live**
 steps call the LLM gateway and need a provider key in `.env`. Commands are marked
-accordingly. Full protocol: [`paper/`](paper/) Appendix B. Short form:
+accordingly. Full protocol: the frozen protocol records in this repository. Short form:
 
 ```bash
 # --- provider-free (offline, deterministic, no network) ---
