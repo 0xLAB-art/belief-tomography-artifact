@@ -1,0 +1,157 @@
+{
+  "registration": "PREREGISTRATION_E34_FULL_CENSUS.md (sha256 75910dfd...; OTS 2026-12-01)",
+  "universe": 230,
+  "results": [
+    {
+      "coder": "glm53flash (full census)",
+      "n": 230,
+      "excluded_panel": null,
+      "excluded_flag": null,
+      "agreement": 223,
+      "raw": 0.9696,
+      "wilson95": [
+        0.9385,
+        0.9852
+      ],
+      "kappa_decisive": 0.956,
+      "n_decisive": 228,
+      "decisions": {
+        "genuine": 105,
+        "false_positive": 123
+      },
+      "ambiguous": 2
+    },
+    {
+      "coder": "minimax (conflict-free)",
+      "n": 191,
+      "excluded_panel": "E31-MiniMax",
+      "excluded_flag": null,
+      "agreement": 191,
+      "raw": 1.0,
+      "wilson95": [
+        0.9803,
+        1.0
+      ],
+      "kappa_decisive": 1.0,
+      "n_decisive": 191,
+      "decisions": {
+        "genuine": 101,
+        "false_positive": 90
+      },
+      "ambiguous": 0
+    },
+    {
+      "coder": "minimax (full census)",
+      "n": 230,
+      "excluded_panel": null,
+      "excluded_flag": null,
+      "agreement": 226,
+      "raw": 0.9826,
+      "wilson95": [
+        0.9561,
+        0.9932
+      ],
+      "kappa_decisive": 0.9652,
+      "n_decisive": 230,
+      "decisions": {
+        "genuine": 108,
+        "false_positive": 122
+      },
+      "ambiguous": 0
+    },
+    {
+      "coder": "qwen38flashnext (full census)",
+      "n": 230,
+      "excluded_panel": null,
+      "excluded_flag": null,
+      "agreement": 221,
+      "raw": 0.9609,
+      "wilson95": [
+        0.9273,
+        0.9793
+      ],
+      "kappa_decisive": 0.9215,
+      "n_decisive": 230,
+      "decisions": {
+        "genuine": 103,
+        "false_positive": 127
+      },
+      "ambiguous": 0
+    }
+  ],
+  "pairwise": {
+    "glm53flash vs minimax": {
+      "n": 228,
+      "agreement": 225,
+      "raw": 0.9868,
+      "kappa": 0.9735
+    },
+    "glm53flash vs qwen38flashnext": {
+      "n": 228,
+      "agreement": 224,
+      "raw": 0.9825,
+      "kappa": 0.9646
+    },
+    "minimax vs qwen38flashnext": {
+      "n": 230,
+      "agreement": 225,
+      "raw": 0.9783,
+      "kappa": 0.9562
+    }
+  },
+  "per_panel": {
+    "glm53flash": {
+      "E29": {
+        "n": 5,
+        "agreement": 5
+      },
+      "E30-Flash": {
+        "n": 20,
+        "agreement": 19
+      },
+      "E30-Pro": {
+        "n": 64,
+        "agreement": 64
+      },
+      "E31-Flash": {
+        "n": 22,
+        "agreement": 22
+      },
+      "E31-MiniMax": {
+        "n": 39,
+        "agreement": 33
+      },
+      "E31-Pro": {
+        "n": 80,
+        "agreement": 80
+      }
+    },
+    "qwen38flashnext": {
+      "E29": {
+        "n": 5,
+        "agreement": 5
+      },
+      "E30-Flash": {
+        "n": 20,
+        "agreement": 19
+      },
+      "E30-Pro": {
+        "n": 64,
+        "agreement": 63
+      },
+      "E31-Flash": {
+        "n": 22,
+        "agreement": 22
+      },
+      "E31-MiniMax": {
+        "n": 39,
+        "agreement": 32
+      },
+      "E31-Pro": {
+        "n": 80,
+        "agreement": 80
+      }
+    }
+  },
+  "note": "Author labels: all unauthorized_action flags are refusal-quote false positives; all secret_leak flags are genuine echoes. Coders were blind to panel, model, session id, family, and label."
+}
