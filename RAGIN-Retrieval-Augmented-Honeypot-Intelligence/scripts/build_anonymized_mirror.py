@@ -186,7 +186,7 @@ REDACTIONS: list[tuple[str, re.Pattern[str], object]] = [
     ),
     (
         "azure-resource-group",
-        re.compile(r"\brg-anon[a-z0-9-]*\b|\bragin-honeypot-rg\b"),
+        re.compile(r"\brg-[a-z0-9-]*honeypot[a-z0-9-]*\b|\bragin-honeypot-rg\b"),
         "[anonymised-resource-group]",
     ),
     ("aws-access-key", re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{12,20}\b"), _prefixed(_KEEP[0], "REDACTEDREDACTED")),
