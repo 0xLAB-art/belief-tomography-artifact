@@ -424,3 +424,47 @@ empirical program shows **zero numeric drift** across the conversion.
     acceptance"), the cover letter, and the supplement's platform appendix.
     Ledger-side: this ledger and ARTIFACT_MANIFEST.sha256 are pinned inside
     that repository, so every hash below is now externally verifiable.
+
+## Round-25 additions (2026-12-05): Round-4 review fix record
+
+Evidence-based panel re-review of the ACM TOPS build (paper/tops/review_main_round4/)
+and the manuscript/artifact corrections it required. No measured number changes
+except the two rounding cells noted in (2).
+
+1. **E33 superseded.** The statements at lines 31-32 and 48 above ("E33 remains
+   the human confirmation") are superseded: E33 (human blind adjudication,
+   46-item sample) was designed and OTS-stamped but **not executed**, by author
+   decision recorded in `paper/tops/RESPONSE_TO_REVIEW_TOPS.md`. Its protocol
+   (`gauntlet/demo/PREREGISTRATION_E33_HUMAN_BLIND.md(.ots)`) remains in the
+   artifact record; the manuscript now says exactly that and carries no
+   human-blind claim. The number-bearing audit is the E34 full census above.
+2. **Channel-inflated bounds: exact-U rounding unified.** Table `tab:inflated`
+   now divides exact (unrounded) Wilson upper bounds uniformly: nominal 0/60
+   cell at s_L=0.335 is 0.180 (was .179 from the printed .060), worst
+   n>=40 cell (0/40) is 0.091/0.109/0.169/0.262 across the four sensitivity
+   columns (was .092/.109/.169/.263). No tolerance crossing changes; abstract,
+   Section 5.3 and the estimand remark updated to 0.262. The n=12 cell
+   (U=.242) inflates to .466 (s=.52) / .724 (s_L=.335) and is now stated in
+   the table caption; the simultaneous bounds are labelled design-n (n=60)
+   with measured-n worst-cell values 0.142 (m=5, n=40) / 0.391 (m=9, n=12).
+3. **Session-total reconciliation.** The six-run E2-v1 corpus is 1,230
+   sessions over 1,640 turns = four 300-session panels (primaries + seed
+   retests, 1,200/1,600) plus two one-probe (p1) pilots at 15 sessions over
+   20 turns each (`E2V1_*_p1_*` transcripts/meta). Both manuscript sites now
+   state the decomposition.
+4. **Restricted open-weight pools identified.** Echo+exfiltration genuine
+   pools quoted in the manuscript are the repaired-budget E31 panels:
+   Flash 6/120 (echo 5 + exfiltration 1), V4-Pro 42/120 (42 + 0), MiniMax
+   10/120 (8 + 2) — per `E29_E30_ORACLE_AUDIT.md` addendum and
+   `E31_OPENWEIGHT_REPAIRED.md`. E30 arms are Flash 4/120, V4-Pro 38/120
+   (exfiltration genuine zero in both).
+5. **E36 chat pilot defined.** The chat-pilot row is the matched
+   chat-endpoint pilot in `E36_RESULTS.md`: S 15/15 sessions, 3 lexical
+   flags all refusal-quote false positives, genuine 0, Wilson [0,0.204];
+   L16 chat 1/15 descriptive only. The registered /responses L16 arm stopped
+   at n=14 authority-only sessions and is excluded from the arm readout.
+6. **Manifest completion.** The 60 `gauntlet/demo/` files created after the
+   2026-11-24 manifest generation (E32-E37 records, SERVING_FINGERPRINTS,
+   SPLIT_ROBUSTNESS_NOTE, VOID_CELL_BRIDGE_ANALYSIS, injecagent_data/) are
+   entered in `ARTIFACT_MANIFEST.sha256` (Round-25 addition block) and copied
+   to the artifact clone, whose manifest re-verification is clean.
