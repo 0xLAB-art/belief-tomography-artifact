@@ -28,8 +28,8 @@
    `full_census_key.jsonl`, sha256 `7ef47927…`; `full_census_meta.json`;
    `coder_*_full.jsonl`; `full_census_agreement.json`;
    `full_census_disagreements.md`; `score_full.py`;
-   `build_full_census.py`). E33 remains the human confirmation on the
-   46-item sample.
+   `build_full_census.py`). E33 (human confirmation, 46-item sample) was
+   designed but not executed --- superseded; see Errata item 1 below.
 2. **E35 long-dwell protocol (launch-ready; no data; no printed claim
    depends on it).** The field panels are single-probe exchanges of at most
    two turns (1,230 E2-v1 sessions over 1,640 turns; 300 sessions over 400
