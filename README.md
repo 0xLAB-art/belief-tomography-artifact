@@ -4,20 +4,17 @@
 
 ### Complete Research Artifact Repository
 
-**Measuring the Belief–Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification**
+**Agent security audit research artifact**
 
-**Author-visible manuscript** · IEEE TDSC single-anonymous review (the paper names its author; deposit commits use the anonymous `0xLAB-art` identity) · *submitted 2026*
-
-[![Venue](https://img.shields.io/badge/venue-IEEE_TDSC-blue)](https://www.computer.org/csdl/journal/tq)
 [![License](https://img.shields.io/badge/license-Apache_2.0-green.svg)](LICENSE)
 [![Manifests](https://img.shields.io/badge/SHA--256_pinned-422_%2B_46_481_files-brightgreen)](docs/paper/belief_tomography/ARTIFACT_MANIFEST.sha256)
 [![Repo size](https://img.shields.io/github/repo-size/0xLAB-art/belief-tomography-artifact)](#)
 [![Last commit](https://img.shields.io/github/last-commit/0xLAB-art/belief-tomography-artifact/main)](#)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](#)
 [![Experiments](https://img.shields.io/badge/registered_experiments-30-9cf)](#)
-[![Review](https://img.shields.io/badge/review-single_anonymous%2C_author_visible-orange)](#)
 
 📘 **[Documentation site](https://0xlab-art.github.io/belief-tomography-artifact/)** ·
+[Agent-audit replays](reproduction/agent-audit/) ·
 🗺️ [Repository map](#-repository-map) ·
 🔬 [Validate a claim](#-how-every-claim-is-checkable) ·
 🚢 [Live-fleet data](#-live-fleet-vps-export-2026-11-27)
@@ -33,11 +30,15 @@
 | **Registered experiments** | 31 (frozen 30-experiment program E1–E31, 24/6 confirmatory–exploratory + post-freeze robustness rerun E32; E24 retired void before registration) |
 | **Frozen deposit** | 422 files, SHA-256 manifest, byte-exact verification |
 | **Full deposit** | 422 + 46,481 hash-pinned files · ~1.2 GB |
-| **Manuscript** | Not hosted here — distributed via IEEE (single file per submission); the ledger quotes every claim, so validation needs no manuscript copy |
+| **Reproducibility** | The claims–evidence ledger maps the reported results to the archive. |
 | **Live-fleet data** | 15,409 served sessions · 15,404 field records · 42,076 pre-NAT connections · full Cowrie logs (2026-10-08 → 11-27) |
 | **Headline audit** | 230 oracle flags adjudicated: 118 refusal-quote FPs + 112 genuine canary echoes · blinded re-audit κ = 0.96 |
 
 ## ⚡ Quick start
+
+The [agent-audit replay](reproduction/agent-audit/) reproduces the gateway
+disclosure limit and the fixed-budget Echo review comparison from aggregate
+counts using Python's standard library.
 
 ```bash
 git clone https://github.com/0xLAB-art/belief-tomography-artifact.git
@@ -103,12 +104,9 @@ HMAC, key unpublished); operator/fleet addresses → `REDACTED_*`. See
 <details>
 <summary><b>2 · Manuscript</b></summary>
 
-The manuscript and its build artifacts are **not hosted in this repository** —
-reviewers receive the paper through IEEE. Validation does not require it: the
-[claims–evidence ledger](guide.md) quotes every claim verbatim. The figure
-data (`paper/tops/figs/figdata/`, 20 manifest-pinned files) was removed
-together with the manuscript on 2026-11-27; the manifest header documents the
-scope reduction.
+The [claims–evidence ledger](docs/paper/belief_tomography/CLAIMS_EVIDENCE_LEDGER.md)
+maps the reported results to the deposit. The frozen manifest header records the scope of
+the archived files.
 
 </details>
 
@@ -276,7 +274,5 @@ documentation — is released under the **Apache License, Version 2.0**
 
 ## 📮 Contact
 
-For questions about this artifact during review, contact the corresponding
-author through the journal's submission system (single-anonymous review; the
-deposit's commit identity is the anonymous `0xLAB-art` organization).
+For questions about this artifact during review, use the submission system.
 

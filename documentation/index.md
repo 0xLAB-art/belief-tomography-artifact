@@ -1,17 +1,6 @@
 # Belief–Claim Gap — Artifact Documentation
 
-Complete research artifact repository for the manuscript
-
-> **Measuring the Belief–Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification**
->
-> IEEE Transactions on Dependable and Secure Computing — submitted 2026.
-> Single-anonymous review: the manuscript names its author; deposit commits
-> use the anonymous `0xLAB-art` identity.
-
-This repository is the **complete, self-contained deposit**: the frozen
-experiment record, the full measurement-platform mirror, and the
-**live-fleet honeypot data itself** — every file hash-pinned by two
-SHA-256 manifests (the manuscript is distributed via IEEE).
+This research artifact includes the frozen experiment record, the measurement-platform mirror, and the live-fleet data. The archived files are hash-pinned by two SHA-256 manifests.
 
 ## At a glance
 
@@ -20,7 +9,7 @@ SHA-256 manifests (the manuscript is distributed via IEEE).
 | Registered experiments | 30 (E1–E31 registry; E24 retired void before registration) |
 | Frozen deposit | 422 files, SHA-256 manifest, byte-exact verification |
 | Full deposit | 422 + 46,481 hash-pinned files · ~1.2 GB |
-| Manuscript | Not hosted here — distributed via IEEE; the ledger quotes every claim |
+| Reproducibility | The claims–evidence ledger maps reported results to the archive. |
 | Live-fleet data | 15,409 served sessions · 15,404 field records · 42,076 pre-NAT connections · full Cowrie logs (2026-10-08 → 11-27) |
 | Headline audit | 230 oracle flags adjudicated: 118 refusal-quote FPs + 112 genuine canary echoes · blinded re-audit κ = 0.96 |
 

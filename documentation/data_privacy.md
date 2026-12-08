@@ -53,14 +53,10 @@ to a reported number.
 **Zero experiment artifacts, data files, or paper files remain outside the
 deposit.**
 
-## Anonymity
+## Artifact attribution
 
-Deposit anonymity is scoped to the **git identity**: the entire commit history
-uses the anonymous `0xLAB-art` identity, and no author identity appears in
-repository metadata. The venue is single-anonymous, so the manuscript itself
-names its author and `CITATION.cff` cites the paper's author; the live-fleet
-and honeypot data remain de-identified at the data level regardless of venue
-policy.
+The artifact uses the `0xLAB-art` repository identity. The live-fleet and
+honeypot data use the redaction procedure described above.
 
 ## Ethics
 

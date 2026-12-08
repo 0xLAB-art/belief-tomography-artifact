@@ -21,11 +21,4 @@ NOTICE-file mechanism for attribution.
 
 ## Citation
 
-`CITATION.cff` at the repository root (author named per the single-anonymous
-venue; the deposit's commit identity is the anonymous `0xLAB-art` org):
-
-```bash
-git clone https://github.com/0xLAB-art/belief-tomography-artifact.git
-```
-
-If you use this artifact package, cite the manuscript and the repository URL.
+Cite the artifact using [CITATION.cff](https://github.com/0xLAB-art/belief-tomography-artifact/blob/main/CITATION.cff).
